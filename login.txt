@@ -1,1 +1,6 @@
+Bharat mata Ki jayyyyy.............
+<<<<<<< HEAD
 Login details will be stored here too.
+=======
+Login details will be stored here
+>>>>>>> feature-login
